@@ -1,0 +1,4 @@
+.venv
+__pycache__
+# Below is the training data directory.
+data/ 
